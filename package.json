@@ -1,0 +1,94 @@
+{
+  "name": "carousel-clinic",
+  "version": "0.1.0",
+  "description": "An accessible, scroll-snap based React carousel with a typed API, optional autoplay, RTL support and an interactive behavior lab.",
+  "keywords": [
+    "react",
+    "carousel",
+    "slider",
+    "accessible",
+    "a11y",
+    "scroll-snap",
+    "rtl",
+    "autoplay",
+    "typescript"
+  ],
+  "homepage": "https://afshinhaghighat.github.io/carousel-clinic/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afshinhaghighat/carousel-clinic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/afshinhaghighat/carousel-clinic/issues"
+  },
+  "author": "Afshin Haghighatnia (https://afshin.dev)",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./styles.css": "./dist/styles.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsup && cp src/styles.css dist/styles.css",
+    "build:lab": "vite build",
+    "build:storybook": "storybook build -o lab-dist/storybook --quiet",
+    "build:site": "npm run build:lab && npm run build:storybook",
+    "storybook": "storybook dev -p 6006",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:e2e": "playwright test",
+    "smoke": "node scripts/smoke-consumer.mjs",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@storybook/addon-a11y": "^11.0.2",
+    "@storybook/addon-docs": "^11.0.2",
+    "@storybook/react-vite": "^11.0.2",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "jsdom": "^31.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "storybook": "^11.0.2",
+    "tsup": "^9.0.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
