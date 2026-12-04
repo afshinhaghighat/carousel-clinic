@@ -1,13 +1,13 @@
 # Carousel Clinic
 
 [![CI](https://github.com/afshinhaghighat/carousel-clinic/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/carousel-clinic/actions/workflows/ci.yml)
-[![npm](https://img.shields.io/npm/v/carousel-clinic.svg)](https://www.npmjs.com/package/carousel-clinic)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/carousel-clinic)](https://bundlephobia.com/package/carousel-clinic)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Pages](https://github.com/afshinhaghighat/carousel-clinic/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/carousel-clinic/)
+[![License](https://img.shields.io/github/license/afshinhaghighat/carousel-clinic)](./LICENSE)
+[![TypeScript](https://img.shields.io/badge/types-TypeScript-3178c6?logo=typescript&logoColor=white)](./src/types.ts)
 
 **An accessible React carousel built on native CSS scroll snap, plus an interactive lab for testing how it behaves.**
 
-**[Live demo →](https://afshinhaghighat.github.io/carousel-clinic/)** · [Storybook](https://afshinhaghighat.github.io/carousel-clinic/storybook/) · [Docs](./docs/README.md) · [npm](https://www.npmjs.com/package/carousel-clinic)
+**[Live demo →](https://afshinhaghighat.github.io/carousel-clinic/)** · [Storybook](https://afshinhaghighat.github.io/carousel-clinic/storybook/) · [Docs](./docs/README.md)
 
 [![Carousel Clinic demo](./docs/hero.png)](https://afshinhaghighat.github.io/carousel-clinic/)
 
