@@ -9,7 +9,7 @@
 
 **[Live demo →](https://afshinhaghighat.github.io/carousel-clinic/)** · [Storybook](https://afshinhaghighat.github.io/carousel-clinic/storybook/) · [Docs](./docs/README.md) · [npm](https://www.npmjs.com/package/carousel-clinic)
 
-[![Carousel Clinic demo](./docs/hero.png)](https://afshinhaghighat.github.io/carousel-clinic/)
+[![Carousel Clinic demo](./docs/screenshots/demo-hero.png)](https://afshinhaghighat.github.io/carousel-clinic/)
 
 ## What it is
 
@@ -24,7 +24,7 @@
 
 The **[live demo](https://afshinhaghighat.github.io/carousel-clinic/)** shows every capability in context (a card rail, a mixed-width gallery, custom thumbnail controls, a Persian RTL rail and autoplay with a live decision log), and ends in **the clinic**: a test bench where you change slide count, widths, direction, loop, autoplay and reduced motion, then watch the live state, a heart-monitor of events and a timestamped event log while you poke at the carousel.
 
-[![The clinic](./docs/clinic.png)](https://afshinhaghighat.github.io/carousel-clinic/#clinic)
+[![The clinic](./docs/screenshots/demo-clinic.png)](https://afshinhaghighat.github.io/carousel-clinic/#clinic)
 
 ## Who it's for
 
