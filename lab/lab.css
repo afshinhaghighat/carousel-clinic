@@ -214,8 +214,8 @@ main, .nav, .footer { max-width: 1200px; margin: 0 auto; padding-inline: 24px; }
 .thumb svg { width: 100%; height: 100%; display: block; }
 .thumb[aria-current='true'] { opacity: 1; border-color: var(--coral); transform: translateY(-2px); }
 
-[lang='fa'] { font-family: 'Vazirmatn', var(--sans); }
-.city h3 { font-family: 'Vazirmatn', var(--sans); font-size: 1.15rem; margin: 10px 4px 2px; }
+[lang='fa'] { font-family: var(--sans), Tahoma, sans-serif; }
+.city h3 { font-family: var(--sans), Tahoma, sans-serif; font-size: 1.15rem; margin: 10px 4px 2px; }
 .city p { margin: 0 4px; color: var(--ink-2); font-size: 0.9rem; }
 
 .quotes { --cc-control-size: 36px; }
