@@ -1,4 +1,4 @@
-body { font-family: 'DM Sans', system-ui, sans-serif; }
+body { font-family: 'Lato', system-ui, sans-serif; }
 .story-card { height: 240px; border-radius: 12px; color: #fff; display: flex; flex-direction: column; justify-content: flex-end; padding: 20px 24px; }
 .story-card b { font-size: 2.6rem; line-height: 1; }
 .story-interactive { height: 240px; border-radius: 12px; border: 2px solid #2f6feb; padding: 20px 24px; display: grid; align-content: center; gap: 10px; }
