@@ -6,10 +6,10 @@ import { Scene } from './Scene';
 import { CopyButton, FA_LABELS, NPM, Pulse, REPO } from './shared';
 
 const POSTCARDS = [
-  { id: 'dusk', title: 'Coral dusk', place: 'Swipe me', seed: 0 },
+  { id: 'clear', title: 'Clear water', place: 'Swipe me', seed: 0 },
   { id: 'lagoon', title: 'Mint lagoon', place: 'Or press the arrows', seed: 1 },
   { id: 'lavender', title: 'Lavender ridge', place: 'Tab in and use ← →', seed: 2 },
-  { id: 'honey', title: 'Honey hour', place: 'Hover to hold autoplay', seed: 3 },
+  { id: 'mist', title: 'Silver mist', place: 'Hover to hold autoplay', seed: 3 },
   { id: 'night', title: 'Night shift', place: 'Pause anytime', seed: 4 },
 ];
 
@@ -145,10 +145,10 @@ function Showcase(props: { id: string; eyebrow: string; title: string; children:
 }
 
 const PRODUCTS = [
-  { name: 'Sunrise print', price: 24 },
+  { name: 'Tidepool print', price: 24 },
   { name: 'Lagoon print', price: 28 },
   { name: 'Lilac print', price: 22 },
-  { name: 'Amber print', price: 26 },
+  { name: 'Silver print', price: 26 },
   { name: 'Midnight print', price: 32 },
   { name: 'Meadow print', price: 24 },
   { name: 'Blossom print', price: 30 },
