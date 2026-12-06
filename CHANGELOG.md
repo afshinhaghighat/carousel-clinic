@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows [Kee
 
 - Demo: refreshed color palette (clinic cyan and medical red) and typography (Lato).
 - Demo: Persian text in the lab and Storybook now uses the Lahzeh variable typeface, self-hosted and scoped to Persian characters.
+- Previous/next and play/pause controls now draw Lucide icons (inlined, still zero dependencies).
+- Demo: icons now come from Lucide.
 
 ## [0.1.0] - 2026-12-03
 

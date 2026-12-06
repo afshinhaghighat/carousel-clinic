@@ -493,7 +493,7 @@ ref.current.goTo('view-3');`}
           Carousel Clinic
         </span>
         <span>
-          MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={NPM}>npm</a> · <a href="./storybook/">Storybook</a>
+          MIT © <a href="https://afshin.dev">Afshin Haghighatnia</a> · <a href={REPO}>GitHub</a> · <a href={NPM}>npm</a> · <a href="./storybook/">Storybook</a> · Icons by <a href="https://lucide.dev">Lucide</a>
         </span>
       </footer>
     </>

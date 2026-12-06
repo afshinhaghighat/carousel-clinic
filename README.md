@@ -181,6 +181,10 @@ Persian text in the lab and Storybook is set in [Lahzeh](https://fontiran.com) b
 a variable Persian-Latin typeface used under license and self-hosted in `lab/fonts/lahzeh/`. The font
 is only part of the demo site, not the npm package.
 
+Icons are from [Lucide](https://lucide.dev) (ISC license). The lab uses `lucide-react`; the carousel's
+own arrow and play/pause icons are Lucide paths inlined in the component, so the package keeps zero
+dependencies.
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
