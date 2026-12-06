@@ -17,8 +17,8 @@
   --code-fg: #e6f6f8;
   --shadow: 0 1px 2px rgba(11, 37, 48, 0.06), 0 10px 30px -12px rgba(11, 37, 48, 0.22);
   --radius: 20px;
-  --display: 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --sans: 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --display: 'Lahzeh', 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --sans: 'Lahzeh', 'Lato', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
   --label: 'Lato', ui-sans-serif, system-ui, sans-serif;
   /* Code only: the system monospace font, no web font. */
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
