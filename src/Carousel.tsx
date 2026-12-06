@@ -91,21 +91,35 @@ function usePrefersReducedMotion(): boolean {
   return reduced;
 }
 
+// Icons below are Lucide (https://lucide.dev, ISC), inlined so the package stays dependency-free.
+const ICON_STROKE = {
+  fill: 'none',
+  stroke: 'currentColor',
+  strokeWidth: 2,
+  strokeLinecap: 'round',
+  strokeLinejoin: 'round',
+} as const;
+
+/** Lucide `chevron-left`; mirrored with CSS for the next button and in RTL. */
 function ArrowIcon() {
   return (
-    <svg className="cc-icon cc-icon-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
-      <path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" strokeWidth="2.25" strokeLinecap="round" strokeLinejoin="round" />
+    <svg className="cc-icon cc-icon-arrow" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false" {...ICON_STROKE} strokeWidth={2.25}>
+      <path d="m15 18-6-6 6-6" />
     </svg>
   );
 }
 
+/** Lucide `pause` / `play`, filled. */
 function RotationIcon({ playing }: { playing: boolean }) {
   return (
-    <svg className="cc-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+    <svg className="cc-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" {...ICON_STROKE} fill="currentColor">
       {playing ? (
-        <path d="M8 5v14M16 5v14" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" />
+        <>
+          <rect x="14" y="3" width="5" height="18" rx="1" />
+          <rect x="5" y="3" width="5" height="18" rx="1" />
+        </>
       ) : (
-        <path d="M8 5.5v13l10.5-6.5z" fill="currentColor" />
+        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
       )}
     </svg>
   );
