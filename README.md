@@ -175,6 +175,12 @@ npm run smoke         # install the packed library into a clean project
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [changelog](./CHANGELOG.md).
 
+## Credits
+
+Persian text in the lab and Storybook is set in [Lahzeh](https://fontiran.com) by Hossein Heidari,
+a variable Persian-Latin typeface used under license and self-hosted in `lab/fonts/lahzeh/`. The font
+is only part of the demo site, not the npm package.
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
