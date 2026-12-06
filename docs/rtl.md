@@ -1,5 +1,7 @@
 # RTL guide
 
+![The Persian RTL rail from the lab](./screenshots/demo-rtl.png)
+
 ## Turning it on
 
 Either set `dir="rtl"` on the carousel or on any ancestor (for example `<html dir="rtl">`). Without the prop, the carousel reads the computed CSS `direction` once on mount; if your app switches direction at runtime, pass `dir` explicitly so the carousel re-aligns.

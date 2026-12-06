@@ -3,15 +3,15 @@ import { Scene } from './Scene';
 
 export const PALETTE = [
   ['#2f6feb', '#7aa7ff'],
-  ['#d1495b', '#f28c8c'],
+  ['#e5484d', '#fecdd3'],
   ['#0f9d78', '#6fd3b4'],
   ['#8a4fff', '#c3a6ff'],
-  ['#e08e0b', '#ffd27a'],
+  ['#a16207', '#fde047'],
   ['#16708a', '#7fd1e8'],
   ['#b5357a', '#f2a1cb'],
   ['#4a5568', '#a0aec0'],
   ['#7a8f00', '#d4e36b'],
-  ['#c2410c', '#fdba74'],
+  ['#0d9488', '#5eead4'],
   ['#1e40af', '#93c5fd'],
   ['#9d174d', '#f9a8d4'],
 ];

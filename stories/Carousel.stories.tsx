@@ -2,7 +2,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useRef, useState } from 'react';
 import { Carousel, type CarouselHandle } from '../src';
 
-const COLORS = ['#2f6feb', '#c2364a', '#0b7a5c', '#7239e0', '#a85d00', '#155f75', '#a12d6c', '#4a5568'];
+const COLORS = ['#2f6feb', '#c2364a', '#0b7a5c', '#7239e0', '#be123c', '#155f75', '#a12d6c', '#4a5568'];
 const NAMES = ['Alpha', 'Bravo', 'Charlie', 'Delta', 'Echo', 'Foxtrot', 'Golf', 'Hotel'];
 const NAMES_FA = ['یک', 'دو', 'سه', 'چهار', 'پنج', 'شش', 'هفت', 'هشت'];
 

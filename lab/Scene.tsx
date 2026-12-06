@@ -7,13 +7,13 @@ export interface Palette {
 }
 
 export const PALETTES: Palette[] = [
-  { sky: ['#ffd9b8', '#ff9e8a'], sun: '#fff4d6', hills: ['#f0776a', '#c94f5d', '#7d2f52'] },
-  { sky: ['#cdeffd', '#8fd3f4'], sun: '#fffbe8', hills: ['#6cc4a1', '#3c9a7e', '#1f5f5b'] },
-  { sky: ['#e8defa', '#b9a5f0'], sun: '#fff6e0', hills: ['#8f7ae6', '#6152c4', '#33307e'] },
-  { sky: ['#fff0c4', '#ffcf6e'], sun: '#ffffff', hills: ['#f2a541', '#d9762b', '#8c3d1f'] },
-  { sky: ['#1d2b53', '#3a4d8f'], sun: '#f6f1d1', hills: ['#5465a8', '#33407a', '#151d3f'] },
-  { sky: ['#d7f5e9', '#9be3c6'], sun: '#fffdf2', hills: ['#58b38f', '#2f8a6c', '#175848'] },
-  { sky: ['#ffe1ec', '#ffb3cc'], sun: '#fff7fb', hills: ['#ef7ba3', '#c94f84', '#7c2c5c'] },
+  { sky: ['#cffafe', '#67e8f9'], sun: '#ffffff', hills: ['#22d3ee', '#0e7490', '#164e63'] },
+  { sky: ['#cdeffd', '#8fd3f4'], sun: '#ffffff', hills: ['#6cc4a1', '#3c9a7e', '#1f5f5b'] },
+  { sky: ['#e8defa', '#b9a5f0'], sun: '#ffffff', hills: ['#8f7ae6', '#6152c4', '#33307e'] },
+  { sky: ['#f1f5f9', '#cbd5e1'], sun: '#ffffff', hills: ['#94a3b8', '#64748b', '#334155'] },
+  { sky: ['#1d2b53', '#3a4d8f'], sun: '#e0f2fe', hills: ['#5465a8', '#33407a', '#151d3f'] },
+  { sky: ['#d7f5e9', '#9be3c6'], sun: '#ffffff', hills: ['#58b38f', '#2f8a6c', '#175848'] },
+  { sky: ['#ffe1ec', '#ffb3cc'], sun: '#ffffff', hills: ['#ef7ba3', '#c94f84', '#7c2c5c'] },
   { sky: ['#e0f0ff', '#a9cdfa'], sun: '#ffffff', hills: ['#7fa8e8', '#4e78c4', '#25427e'] },
 ];
 
