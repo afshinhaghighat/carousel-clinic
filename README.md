@@ -26,6 +26,8 @@ The **[live demo](https://afshinhaghighat.github.io/carousel-clinic/)** shows ev
 
 [![The clinic](./docs/screenshots/demo-clinic.png)](https://afshinhaghighat.github.io/carousel-clinic/#clinic)
 
+[![The Persian RTL rail, set in Lahzeh](./docs/screenshots/demo-rtl.png)](https://afshinhaghighat.github.io/carousel-clinic/#showcase)
+
 ## Who it's for
 
 Developers who need a carousel that passes an accessibility review, works on touch devices without a gesture library, and behaves predictably enough to write tests against.
