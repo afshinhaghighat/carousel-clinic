@@ -26,6 +26,8 @@ The **[live demo](https://afshinhaghighat.github.io/carousel-clinic/)** shows ev
 
 [![The clinic](./docs/screenshots/demo-clinic.png)](https://afshinhaghighat.github.io/carousel-clinic/#clinic)
 
+[![The Persian RTL rail, set in Lahzeh](./docs/screenshots/demo-rtl.png)](https://afshinhaghighat.github.io/carousel-clinic/#showcase)
+
 ## Who it's for
 
 Developers who need a carousel that passes an accessibility review, works on touch devices without a gesture library, and behaves predictably enough to write tests against.
@@ -172,6 +174,12 @@ npm run smoke         # install the packed library into a clean project
 ```
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [changelog](./CHANGELOG.md).
+
+## Credits
+
+Persian text in the lab and Storybook is set in [Lahzeh](https://fontiran.com) by Hossein Heidari,
+a variable Persian-Latin typeface used under license and self-hosted in `lab/fonts/lahzeh/`. The font
+is only part of the demo site, not the npm package.
 
 ## License
 
