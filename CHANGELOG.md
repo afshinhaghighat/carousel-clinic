@@ -7,6 +7,7 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - Demo: refreshed color palette (clinic cyan and medical red) and typography (Lato).
+- Demo: Persian text in the lab and Storybook now uses the Lahzeh variable typeface, self-hosted and scoped to Persian characters.
 
 ## [0.1.0] - 2026-12-03
 
