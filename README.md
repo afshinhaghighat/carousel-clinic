@@ -181,6 +181,10 @@ Persian text in the lab and Storybook is set in [Lahzeh](https://fontiran.com) b
 a variable Persian-Latin typeface used under license and self-hosted in `lab/fonts/lahzeh/`. The font
 is only part of the demo site, not the npm package.
 
+## Changelog and versions
+
+Every merged change is logged in [CHANGELOG.md](CHANGELOG.md), and each version is tagged with a [GitHub release](https://github.com/afshinhaghighat/carousel-clinic/releases). Fixes are patch releases and new features are minor releases; while the version is 0.x, a breaking change is a minor release marked **Breaking:** in the changelog. Each pull request adds a changeset (`npx changeset`); see [RELEASING.md](RELEASING.md).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)
