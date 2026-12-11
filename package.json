@@ -1,6 +1,6 @@
 {
   "name": "carousel-clinic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "An accessible, scroll-snap based React carousel with a typed API, optional autoplay, RTL support and an interactive behavior lab.",
   "keywords": [
     "react",

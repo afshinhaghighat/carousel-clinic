@@ -2,6 +2,14 @@
 
 All notable changes to this project are recorded here, one entry per release. Versions follow [Semantic Versioning](https://semver.org): fixes are patch releases and new features are minor releases. While the version is 0.x, breaking changes bump the minor version and are marked **Breaking:**. How releases are made is described in [RELEASING.md](RELEASING.md).
 
+## [0.1.1](https://github.com/afshinhaghighat/carousel-clinic/releases/tag/v0.1.1) - 2026-12-11
+
+### Fixes and improvements
+
+- Demo: Persian text in the lab and Storybook now uses the Lahzeh variable typeface, self-hosted and scoped to Persian characters. ([#5](https://github.com/afshinhaghighat/carousel-clinic/pull/5))
+
+- Demo: refreshed color palette (clinic cyan and medical red) and typography (Lato). ([#5](https://github.com/afshinhaghighat/carousel-clinic/pull/5))
+
 ## [0.1.0](https://github.com/afshinhaghighat/carousel-clinic/releases/tag/v0.1.0) - 2026-12-03
 
 ### Added
